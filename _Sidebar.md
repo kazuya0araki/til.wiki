@@ -1,2 +1,2 @@
-- [Home]()
-  - [1]()
+- [Home](https://github.com/araki-ka/til/wiki)
+  - [1](https://github.com/araki-ka/til/wiki/1)
